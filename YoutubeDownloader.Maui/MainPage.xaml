@@ -50,7 +50,7 @@
         <CollectionView Grid.Row="1"
                   VerticalOptions="Fill"
                   ItemTemplate="{StaticResource DownloadContextTemplate}"
-                  ItemsSource="{Binding DownloadStatuses ,Mode=TwoWay}" />
+                  ItemsSource="{Binding DownloadStatuses}" />
         <ActivityIndicator Grid.Row="1"
                            IsRunning="{Binding IsPrefetching}"
                            Scale="1.6"
